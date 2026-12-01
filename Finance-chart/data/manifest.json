@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T10:03:02+00:00",
+ "generated": "2026-12-01T13:10:29+00:00",
  "end": "2026-11-30",
  "series": [
   {
@@ -364,6 +364,25 @@
    "detail": null
   },
   {
+   "id": "kospi",
+   "name": "코스피 지수 (KOSPI)",
+   "group": "stock",
+   "unit": "pt",
+   "kind": "line",
+   "freq": "daily",
+   "source": "한국은행 ECOS 802Y001 (주식시장 일별 - KOSPI 종가)",
+   "url": "https://ecos.bok.or.kr/",
+   "caution": "통계표 802Y001 은 항목 이름으로 자동 선택 - 첫 수집 결과로 항목과 시작 시점 검증 필요. 가격지수(배당 제외). 값은 한국거래소 자료와 대조 필요",
+   "hidden": false,
+   "order": 1.5,
+   "status": "ok",
+   "start": "1995-01-03",
+   "end": "2026-11-30",
+   "n": 8066,
+   "updated": "2026-12-01",
+   "detail": "통계표 802Y001 / 항목 0001000 (KOSPI지수)"
+  },
+  {
    "id": "kosdaq",
    "name": "코스닥 지수",
    "group": "stock",
@@ -399,7 +418,7 @@
    "end": "2026-11-30",
    "n": 8774,
    "updated": "2026-12-01",
-   "detail": "동방재부(Eastmoney) push2his.eastmoney.com 일봉 종가 000001"
+   "detail": "시나 재경(Sina Finance) sh000001 일봉 종가"
   },
   {
    "id": "us_cpi",
